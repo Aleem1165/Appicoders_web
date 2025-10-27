@@ -24,7 +24,6 @@ export default function Header() {
 
     return (
         <header className="absolute top-0 left-0 w-full bg-transparent px-8 h-32 flex items-center justify-between z-50">
-            {/* Logo */}
             <div className="flex items-center cursor-pointer">
                 <img
                     src={images.logo}
@@ -33,7 +32,6 @@ export default function Header() {
                 />
             </div>
 
-            {/* Right side (desktop) */}
             <div className="hidden lg:flex flex-col items-end">
                 <div className="flex items-center gap-3 xl:gap-8">
                     <span className={`font-medium text-white cursor-pointer ${hoverUnderlineAnimation}`}>Home</span>
@@ -52,7 +50,6 @@ export default function Header() {
                 </div>
             </div>
 
-            {/* Hamburger for mobile */}
             <div className="lg:hidden flex items-center">
                 <button onClick={() => setIsOpen(!isOpen)}>
                     {isOpen ? (

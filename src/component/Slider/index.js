@@ -18,7 +18,6 @@ export default function Slider() {
         );
     };
 
-    // Handle Previous Slide
     const handlePrev = () => {
         setCurrentIndex((prevIndex) =>
             prevIndex === 0 ? sliderData.length - 1 : prevIndex - 1
@@ -34,13 +33,13 @@ export default function Slider() {
 
     return (
         <div
-            className="w-full min-h-screen lg:h-[765px] bg-cover bg-center bg-no-repeat flex items-center justify-center pt-6"
+            className="w-full bg-cover bg-center bg-no-repeat flex items-center justify-center"
             style={{
                 backgroundImage: `url(${images.sliderBG})`,
             }}
         >
-            <div className="relative w-full h-screen flex flex-col md:flex-row items-center justify-center bg-transparent text-white overflow-hidden">
-                <div className=" flex items-center justify-center p-6">
+            <div className="relative w-full h-screen flex flex-col md:flex-row items-center justify-center bg-transparent text-white overflow-hidden mt-6">
+                <div className=" flex items-center justify-center">
                     <AnimatePresence mode="wait">
                         <motion.img
                             key={currentIndex}
@@ -50,7 +49,7 @@ export default function Slider() {
                             animate={{ opacity: 1, scale: 1 }}
                             exit={{ opacity: 0, scale: 1.05 }}
                             transition={{ duration: 0.6, ease: "easeInOut" }}
-                            className="w-auto h-auto max-h-[80vh] h-[40vh] sm:h-[50vh] md:h-[70vh] lg:h-[80vh] object-contain rounded-lg"
+                            className="w-auto h-[250px] sm:h-[280px] md:h-[350px] xl:h-[500px] object-contain rounded-lg"
                         />
                     </AnimatePresence>
                 </div>
@@ -87,7 +86,7 @@ export default function Slider() {
                 </div>
             </div>
             {/* <div className="bg-yellow-500 absolute bottom-10 right-[20%]">asd</div> */}
-            <div className="md:flex flex-row hidden items-center justify-center gap-3 absolute bottom-16 lg:bottom-0 right-[10%] xl:right-[22%] cursor-pointer hover:opacity-90">
+            <div className="md:flex flex-row hidden items-center justify-center gap-3 absolute bottom-16 right-[10%] xl:right-[22%] cursor-pointer hover:opacity-90">
                 <div className="bg-white p-1 rounded-full active:scale-95" onClick={handlePrev}>
                     <ArrowLeftIcon className="text-black w-6 h-6" />
                 </div>

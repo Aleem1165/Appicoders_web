@@ -4,7 +4,13 @@ module.exports = {
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+       colors:{
+        red:'#E01923',
+        disableRed:'#EF8C91',
+        grey:'#262835'
+      }
+    },
   },
   plugins: [],
 }
